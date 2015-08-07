@@ -8,3 +8,5 @@ Features
 * Captures attachments
 * Server runs on Windows, OSX, and Linux!
 * Configurable to run on any address and port
+
+THIS WIKI IS A WORK IN PROGRESS.
