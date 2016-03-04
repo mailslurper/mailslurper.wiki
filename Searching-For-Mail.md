@@ -35,6 +35,8 @@ Once a search is saved you can use it again by pressing the **Saved Searches** b
 
 ![Close-up of Saved Search Selector](images/closeup-saved-search-selector.png)
 
+It is important to note that saving a search ***does not*** save the date range.
+
 Up next:
 --------
 [Managing Saved Searches](Managing-Saved-Searches)
