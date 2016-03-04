@@ -17,5 +17,4 @@ Table of Contents
 	* [Searching For Mail](Searching-For-Mail)
 	* [Managing Saved Searches](Managing-Saved-Searches)
 	* [Configuring MailSlurper](Configuring-MailSlurper)
-
-THIS WIKI IS A WORK IN PROGRESS.
+		* [Using a SQL Server](Using-A-SQL-Server)

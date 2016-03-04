@@ -25,6 +25,12 @@ Search criteria determine how you will filter the email list view. If you only w
 
 Please note that the search criteria is done by combining all of these items together. So, for example, if you enter ```bob``` into the **Subject or Message** box, and ```jane``` into the **To** box, MailSlurper will only display emails that meet ***both*** criteria.
 
+When searching it can be helpful to narrow your criteria by a date range. The date range selector allows you to do just that.
+
+![Close-up of Email Search Date Selector](images/closeup-email-search-date-selector.png)
+
+The date range selector provides some preset ranges for convience. It also allows you to specify a custom range. Please note that you cannot select any more than a two month timespan.
+
 Saved Searches
 --------------
 Saved searches are search criteria that you have named and saved for future use. This is done by entering the search criteria you desire, then pressing the **Save** button. Doing this will present a dialog where you must type in the name of this search.
