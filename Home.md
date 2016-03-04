@@ -12,5 +12,9 @@ Features
 Table of Contents
 -----------------
 * [Getting started](Getting-Started)
+* [User Guide](User-Guide)
+	* [Using MailSlurper](Using-MailSlurper)
+	* [Searching For Mail](Searching-For-Mail)
+	* [Configuring MailSlurper](Configuring-MailSlurper)
 
 THIS WIKI IS A WORK IN PROGRESS.
