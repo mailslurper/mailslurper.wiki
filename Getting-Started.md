@@ -35,3 +35,7 @@ Once you've updated be sure to save your changes to **config.json**.
 Step 3 - Running
 ----------------
 Now that you have MailSlurper configured all that is left to do is run it. Run the executable file named **mailslurper** for OSX, **mailslurper.exe** for Windows. Now open your favorite web browser and browse to **http://localhost:8080**. Congratulations! MailSlurper is now ready to slurp up mail for any of your applications and development projects setup to send mail to localhost on port 25!
+
+Up next:
+--------
+[User-Guide](MailSlurper User Guide)
