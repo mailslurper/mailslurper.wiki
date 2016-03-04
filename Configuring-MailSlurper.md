@@ -2,3 +2,4 @@ There are two facets to configuring MailSlurper. The first is the server configu
 
 * [User Configuration](User-Configuration)
 * [Server Configuration](Server-Configuration)
+* [Using a SQL Server](Using-A-SQL-Server)
