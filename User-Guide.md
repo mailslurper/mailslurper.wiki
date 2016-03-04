@@ -4,4 +4,5 @@ The section is divided into three sections.
 
 * [Using MailSlurper](Using-MailSlurper)
 * [Searching For Mail](Searching-For-Mail)
+* [Managing Saved Searches](Managing-Saved-Searches)
 * [Configuring MailSlurper](Configuring-MailSlurper)
