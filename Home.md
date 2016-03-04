@@ -15,6 +15,7 @@ Table of Contents
 * [User Guide](User-Guide)
 	* [Using MailSlurper](Using-MailSlurper)
 	* [Searching For Mail](Searching-For-Mail)
+	* [Managing Saved Searches](Managing-Saved-Searches)
 	* [Configuring MailSlurper](Configuring-MailSlurper)
 
 THIS WIKI IS A WORK IN PROGRESS.
