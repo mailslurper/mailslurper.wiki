@@ -2,3 +2,25 @@ Once you've installed and configured MailSlurper open your favorite browser to t
 
 ![Main Interface](images/main-interface-screenshot.png)
 
+Header
+------
+At the very top of the window is the **header** area.
+
+![Close-up of Header](images/closeup-header.png)
+
+The header has three main components:
+
+0. Primary Navigation
+0. Action Buttons
+0. Information Button
+
+### Primary Navigation
+The **Primary Navigation** contains links to move around MailSlurper. There are three buttons found at the top that make up this navigation. The **Home Button** takes you to your list of captured emails. This is where you will spend most of your time. The **Filter Button** will navigate to the the *Saved Searches* page. Here you can manage any search filter sets you have saved. The **Information Button**, when clicked, will pop up an information bubble that displays data about what emails you are currently viewing.
+
+![Information Bubble](images/information-bubble.png)
+
+In the above screenshot you can see that we are viewing email that meet the following criteria:
+
+* We are on page 1 of our search results
+* We are viewing emails that have a subject or message body that contain the text ***Text***
+* We are viewing emails that were sent between March 1st and March 31st 2016
