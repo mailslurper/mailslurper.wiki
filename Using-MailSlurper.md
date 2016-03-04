@@ -31,5 +31,15 @@ In the above screenshot you can see that we are viewing email that meet the foll
 * We are viewing emails that have a subject or message body that contain the text ***Text***
 * We are viewing emails that were sent between March 1st and March 31st 2016
 
-The Mail List
--------------
+Email List View
+---------------
+Just below the **Action Buttons** is the *email list view*. Here is where you see all emails captured by MailSlurper.
+
+![Close-up of Email List View](images/closeup-email-list-view.png)
+
+Emails displayed here are show in decending order by the date the email was sent. This view shows, at a glance, the date sent, the subject of the email, and the email address of the sender. If an email has one or more attachments a paperclip icon is displayed to the left of the sent date. Up to 50 emails are shown at a time. If there are more pages of emails to view a set of paging navigation buttons will be displayed below the email list.
+
+![Paging Navigation Buttons](images/email-list-view-paging-buttons.png)
+
+Clicking on subject of an email will load the details of that email and display them in the **Mail Details View**.
+
