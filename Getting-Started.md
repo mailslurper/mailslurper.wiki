@@ -30,7 +30,7 @@ Let's see what that might look like if we wanted to access the web-based adminis
 }
 ```
 
-Once you've updated be sure to save your changes to **config.json**.
+Once you've updated be sure to save your changes to **config.json**. For more detail about **config.json** see [Server Configuration](Server-Configuration).
 
 Step 3 - Running
 ----------------
