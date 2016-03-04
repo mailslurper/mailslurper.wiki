@@ -1,0 +1,1 @@
+MailSlurper is Copyright (c) 2013-2016 Adam Presley. It is released under the MIT software license.
