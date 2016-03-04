@@ -15,7 +15,13 @@ The header has three main components:
 0. Information Button
 
 ### Primary Navigation
-The **Primary Navigation** contains links to move around MailSlurper. There are three buttons found at the top that make up this navigation. The **Home Button** takes you to your list of captured emails. This is where you will spend most of your time. The **Filter Button** will navigate to the the *Saved Searches* page. Here you can manage any search filter sets you have saved. The **Information Button**, when clicked, will pop up an information bubble that displays data about what emails you are currently viewing.
+The **Primary Navigation** contains links to move around MailSlurper. There are three buttons found at the top that make up this navigation. The **Home Button** takes you to your list of captured emails. This is where you will spend most of your time. The **Filter Button** will navigate to the the *Saved Searches* page. Here you can manage any search filter sets you have saved. The last button is the **Configuration Button**, which will take you to the configuration page. Here you can alter some of the basic behaviors of MailSlurper.
+
+### Action Buttons
+There are two action buttons: **Refresh** and **Search**. The refresh button does exactly as advertised. When pressed it will reload the email list view and display any new emails captured. The search button will present a dialog that allows you to filter the email list view using a number of search controls. See [Searching For Mail](Searching-For-Mail) for more details on searching and filtering the email list view.
+
+### Information Button
+The **Information Button**, when clicked, will pop up an information bubble that displays data about what emails you are currently viewing.
 
 ![Information Bubble](images/information-bubble.png)
 
@@ -24,3 +30,6 @@ In the above screenshot you can see that we are viewing email that meet the foll
 * We are on page 1 of our search results
 * We are viewing emails that have a subject or message body that contain the text ***Text***
 * We are viewing emails that were sent between March 1st and March 31st 2016
+
+The Mail List
+-------------
