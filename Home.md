@@ -9,4 +9,8 @@ Features
 * Server runs on Windows, OSX, and Linux!
 * Configurable to run on any address and port
 
+Table of Contents
+-----------------
+* [Getting started](Getting-Started)
+
 THIS WIKI IS A WORK IN PROGRESS.
