@@ -38,4 +38,4 @@ Now that you have MailSlurper configured all that is left to do is run it. Run t
 
 Up next:
 --------
-[User-Guide](MailSlurper User Guide)
+[MailSlurper User Guide](User-Guide)

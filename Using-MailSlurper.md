@@ -49,3 +49,7 @@ Clicking on subject of an email will load the details of that email and display 
 ![Close-up of Email Detail View](images/closeup-email-detail-view.png)
 
 This view will display who the email was sent to, who sent the email, and what the subject is. If there are any attachments those are displayed as clickable links. Clicking on an attachment will attempt to open it. Image attachments are displayed in a nifty shadowbox. All other attachment types are either opened by your browser, or downloaded. Finally the remaining area contains the body of the email. MailSlurper is able to parse and display text-based email, HTML-based email, and multipart text and HTML emails. When an email is multipart text and HTML, the HTML version is displayed.
+
+Up next:
+--------
+[Searching For Mail](Searching-For-Mail)
