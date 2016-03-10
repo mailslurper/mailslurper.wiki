@@ -26,7 +26,9 @@ Let's see what that might look like if we wanted to access the web-based adminis
 	"dbDatabase": "./mailslurper.db",
 	"dbUserName": "",
 	"dbPassword": "",
-	"maxWorkers": 1000
+	"maxWorkers": 1000,
+	"keyFile": "",
+	"certFile": ""
 }
 ```
 
