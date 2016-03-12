@@ -3,11 +3,13 @@ Welcome to the MailSlurper wiki! MailSlurper is a small SMTP mail server that sl
 Features
 --------
 * Responsive web-based interface
+* Themes
 * Search for mails by subject, body, sender, or recipient
 * Save frequently used searches
 * Captures attachments
 * Server runs on Windows, OSX, and Linux!
 * Configurable to run on any address and port
+* SSL support
 
 Table of Contents
 -----------------
