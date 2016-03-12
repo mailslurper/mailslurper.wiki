@@ -20,3 +20,5 @@ Table of Contents
 		* [User Configuration](User-Configuration)
 		* [Server Configuration](Server-Configuration)
 		* [Using a SQL Server](Using-A-SQL-Server)
+* [API Guide](API-Guide)
+	* [RESTful API Reference](RESTful-API-Reference)
