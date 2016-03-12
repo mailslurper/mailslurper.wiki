@@ -166,3 +166,5 @@ If an invalid page number (ie. non-numeric) is provided a 400 Bad Request will b
 If there is an error retrieving the email collection from the storage device a 500 Server Error will be returned with a message of ```Problem getting mail collection```. Additional information will be available in the console output where MailSlurper is running.
 
 If there is an error getting the email count a 500 Server Error will be returned with a message of ```Error getting record count```. Additional information will be available in the console output where MailSlurper is running.
+
+## More coming soon.
