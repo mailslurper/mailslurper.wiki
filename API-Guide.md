@@ -13,5 +13,5 @@ Table of Contents
 -----------------
 
 * [Email Endpoints](Email-Endpoints)
-* Attachment Endpoints
+* [Attachment Endpoints](Attachment-Endpoints)
 * Seed Data Endpoints
