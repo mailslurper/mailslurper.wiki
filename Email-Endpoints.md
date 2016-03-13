@@ -1,7 +1,7 @@
 The following is a reference to the available RESTful API endpoints related to email. Once MailSlurper is running these endpoints are available for consumption. They require no authentication or any special protocols. All are called over HTTP on the address and port as configured in **config.json**. See [Server Configuration](Server-Configuration) for more details on configuring MailSlurper.
 
-Email Endpoints
----------------
+Endpoints
+---------
 
 ### GET: /mail/{mailID}
 Retrieves a single email item by ID. This endpoint will return an object representing this email, as well as a list of any attachments. Note that attachment contents are *not* included in this response. Please see the **Attachment Endpoints** section for more information on how to retrieve the contents of an attachment.
@@ -167,4 +167,54 @@ If there is an error retrieving the email collection from the storage device a 5
 
 If there is an error getting the email count a 500 Server Error will be returned with a message of ```Error getting record count```. Additional information will be available in the console output where MailSlurper is running.
 
-## More coming soon.
+### GET: /mailcount
+Returns the total number of emails captured by MailSlurper into storage.
+
+#### Responses
+
+**200 OK**
+
+When an email is retrieved a 200 response is returned with a JSON body.
+
+```js
+{
+  "mailCount": 100
+}
+```
+
+**500 Server Error**
+
+If there is an error retrieving the email count from the storage device a 500 Server Error will be returned with a message of ```Problem getting mail count```. Additional information will be available in the console output where MailSlurper is running.
+
+### DELETE: /mail
+Deletes emails from the storage device based on a criteria called a *Prune Code*. A prune code represents a date range for which to remove emails.
+
+### Body
+The body must contain a JSON data structure called a **DeleteMailRequest**. It looks like the following.
+
+```js
+{
+  "pruneCode": "60plus"
+}
+```
+
+Value prune code include the following.
+
+* **60plus** - Any emails that are 60 days or older
+* **30plus** - Any emails that are 30 days or older
+* **2wksplus** - Any emails that are 2 weeks or older
+
+#### Responses
+
+**200 OK**
+
+When emails are successfully deleted a 200 response with a body of ```OK``` is returned.
+
+**400 Bad Request**
+
+If the JSON body passed into the request is invalid a 400 Bad Request will be returned. If the prune code passed in is invalid, a 400 Bad Request will be returned.
+
+**500 Server Error**
+
+If there is an error deleting emails from the storage device a 500 Server Error will be returned with a message of ```There was a problem deleting mails```. Additional information will be available in the console output where MailSlurper is running.
+
