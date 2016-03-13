@@ -9,6 +9,9 @@ This tier is another HTTP server which offers RESTful style endpoints that facil
 ### SMTP Server
 This is the meat and potatoes of MailSlurper. The SMTP Server is responsible for listening on a port for incoming SMTP client connections, servicing those connections, and storing captured emails into your storage engine. The **SMTP Server** makes use of the [libmailslurper](https://github.com/mailslurper/libmailslurper) library for TCP network interaction, email parsing, and storage activities.
 
-Up next:
---------
-[RESTful API Reference](RESTful-API-Reference)
+Table of Contents
+-----------------
+
+* [Email Endpoints](Email-Endpoints)
+* Attachment Endpoints
+* Seed Data Endpoints
