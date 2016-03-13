@@ -203,6 +203,7 @@ Value prune code include the following.
 * **60plus** - Any emails that are 60 days or older
 * **30plus** - Any emails that are 30 days or older
 * **2wksplus** - Any emails that are 2 weeks or older
+* **all** - All emails
 
 #### Responses
 
