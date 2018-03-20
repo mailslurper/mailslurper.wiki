@@ -16,7 +16,9 @@ For MailSlurper to run correctly it must be configured. In the [Getting Started]
 	"dbPassword": "",
 	"maxWorkers": 1000,
 	"keyFile": "",
-	"certFile": ""
+	"certFile": "",
+	"adminKeyFile": "",
+	"adminCertFile": ""
 }
 ```
 
@@ -39,8 +41,10 @@ Let's get a breakdown of what each line is for.
 * **dbUserName** and **dbPassword** - Credentials used to access your SQL server. This is not used for SQLite
 * **maxWorkers** - Defines the maximum number of email processors. **1000** is usually plenty for most setups. For really high volume, on a server with plenty of resources (read RAM), you can set this higher
 	* A single worker processes a single incoming email
-* **keyFile** - Private key file. Used for running MailSlurper over SSL. Optional
-* **certFile** - SSL certificate file. Used for running MailSlurper over SSL. Optional
+* **keyFile** - Private key file. Used for running MailSlurper's SMTP server and services over SSL. Optional
+* **certFile** - SSL certificate file. Used for running MailSlurper's SMTP server and services over SSL. Optional
+* **adminKeyFile** - Private key file. Used for running the MailSlurper Admin over SSL. Optional
+* **adminCertFile** - SSL certificate file. Used for running the MailSlurper Admin over SSL. Optional
 
 By default the **config.json** file comes ready to run locally using SQLite, which is quite sufficient for simple usage. See [Using a SQL Server](Using-A-SQL-Server) for more information on how to setup and use a SQL server.
 
@@ -71,6 +75,8 @@ Here is an example configuration file that makes use of the certificate files ge
 	"dbPassword": "",
 	"maxWorkers": 1000,
 	"keyFile": "./mailslurper-key.pem",
-	"certFile": "./mailslurper-cert.pem"
+	"certFile": "./mailslurper-cert.pem",
+	"adminKeyFile": "./mailslurper-key.pem",
+	"adminCertFile": "./mailslurper-cert.pem"
 }
 ```
