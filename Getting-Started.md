@@ -28,7 +28,9 @@ Let's see what that might look like if we wanted to access the web-based adminis
 	"dbPassword": "",
 	"maxWorkers": 1000,
 	"keyFile": "",
-	"certFile": ""
+	"certFile": "",
+	"adminKeyFile": "",
+	"adminCertFile": ""
 }
 ```
 
