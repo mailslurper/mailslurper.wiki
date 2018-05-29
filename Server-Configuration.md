@@ -18,7 +18,7 @@ For MailSlurper to run correctly it must be configured. In the [Getting Started]
 	"keyFile": "",
 	"certFile": "",
 	"adminKeyFile": "",
-	"adminCertFile": ""
+	"adminCertFile": "",
 	"authenticationScheme": "",
 	"authSecret": "",
 	"authSalt": "",
