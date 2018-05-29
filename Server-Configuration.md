@@ -87,6 +87,11 @@ Here is an example configuration file that makes use of the certificate files ge
 	"keyFile": "./mailslurper-key.pem",
 	"certFile": "./mailslurper-cert.pem",
 	"adminKeyFile": "./mailslurper-key.pem",
-	"adminCertFile": "./mailslurper-cert.pem"
+	"adminCertFile": "./mailslurper-cert.pem",
+	"authenticationScheme": "",
+	"authSecret": "",
+	"authSalt": "",
+	"authTimeoutInMinutes": 120,
+	"credentials": {}
 }
 ```
