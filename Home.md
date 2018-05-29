@@ -10,6 +10,7 @@ Features
 * Server runs on Windows, OSX, and Linux!
 * Configurable to run on any address and port
 * SSL support
+* Basic user authentication
 
 Table of Contents
 -----------------
@@ -22,4 +23,5 @@ Table of Contents
 		* [User Configuration](User-Configuration)
 		* [Server Configuration](Server-Configuration)
 		* [Using a SQL Server](Using-A-SQL-Server)
+		* [Authentication](Authentication)
 * [API Guide](API-Guide)

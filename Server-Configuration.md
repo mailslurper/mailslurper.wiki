@@ -5,9 +5,9 @@ For MailSlurper to run correctly it must be configured. In the [Getting Started]
 	"wwwAddress": "127.0.0.1",
 	"wwwPort": 8080,
 	"serviceAddress": "127.0.0.1",
-	"servicePort": 8888,
+	"servicePort": 8085,
 	"smtpAddress": "127.0.0.1",
-	"smtpPort": 25,
+	"smtpPort": 2500,
 	"dbEngine": "SQLite",
 	"dbHost": "",
 	"dbPort": 0,
@@ -19,6 +19,11 @@ For MailSlurper to run correctly it must be configured. In the [Getting Started]
 	"certFile": "",
 	"adminKeyFile": "",
 	"adminCertFile": ""
+	"authenticationScheme": "",
+	"authSecret": "",
+	"authSalt": "",
+	"authTimeoutInMinutes": 120,
+	"credentials": {}
 }
 ```
 
@@ -45,6 +50,11 @@ Let's get a breakdown of what each line is for.
 * **certFile** - SSL certificate file. Used for running MailSlurper's SMTP server and services over SSL. Optional
 * **adminKeyFile** - Private key file. Used for running the MailSlurper Admin over SSL. Optional
 * **adminCertFile** - SSL certificate file. Used for running the MailSlurper Admin over SSL. Optional
+* **authenticationScheme** - Instructs MailSlurper to enable authentication to access the administrator. Valid values are: **basic**. See [Configure Basic Authentication](Configure-Basic-Authentication) for more information
+* **authSecret** - Password secret used to secure cookies and JWT tokens. Only required if authenticationScheme is configured. See [Configure Basic Authentication](Configure-Basic-Authentication) for more information
+* **authSalt** - Password salt to increase encryption security. Only required if authenticationScheme is configured. See [Configure Basic Authentication](Configure-Basic-Authentication) for more information
+* **authTimeoutInMinutes** - Timeout expiration for user session when authenticationScheme is configured. Time is measured in minutes. See [Configure Basic Authentication](Configure-Basic-Authentication) for more information
+* **credentials** - A map of user names whose values are hashed passwords. Only required if authenticationScheme is configured. See [Configure Basic Authentication](Configure-Basic-Authentication) for more information
 
 By default the **config.json** file comes ready to run locally using SQLite, which is quite sufficient for simple usage. See [Using a SQL Server](Using-A-SQL-Server) for more information on how to setup and use a SQL server.
 
