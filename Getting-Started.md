@@ -30,7 +30,13 @@ Let's see what that might look like if we wanted to access the web-based adminis
 	"keyFile": "",
 	"certFile": "",
 	"adminKeyFile": "",
-	"adminCertFile": ""
+	"adminCertFile": "",
+	"authenticationScheme": "",
+	"authSecret": "",
+	"authSalt": "",
+	"authTimeoutInMinutes": 120,
+	"credentials": {
+	}
 }
 ```
 
