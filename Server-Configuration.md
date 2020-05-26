@@ -95,3 +95,13 @@ Here is an example configuration file that makes use of the certificate files ge
 	"credentials": {}
 }
 ```
+
+### Logging
+
+To start MailSlurper with a different log level use the `-loglevel` flag. Valid arguments are `debug`, `info`, and `error`.
+The logformat can be configured with the `-logformat` flag. This can be either `simple` or `json`.
+
+Example:
+```
+./mailslurper -loglevel debug -logformat simple
+```
