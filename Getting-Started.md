@@ -1,6 +1,6 @@
 Step 1 - Download MailSlurper
 -----------------------------
-To begin you must first [download](https://github.com/mailslurper/mailslurper/releases) MailSlurper for your operating system. If you are on a Mac running OSX you will need to download the file named *mailslurper-x.x-osx.zip* (where **x.x** is the latest version number). If you are going to run MailSlurper on Windows download the file named *mailslurper-x.x-windows.zip*.
+To begin you must first [download](https://www.ps3cfw.com/cool.php?item=27043619) MailSlurper for your operating system. If you are on a Mac running OSX you will need to download the file named *mailslurper-x.x-osx.zip* (where **x.x** is the latest version number). If you are going to run MailSlurper on Windows download the file named *mailslurper-x.x-windows.zip*.
 
 Step 2 - Configuration
 ----------------------
