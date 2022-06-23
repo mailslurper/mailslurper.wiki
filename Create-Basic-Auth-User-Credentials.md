@@ -34,7 +34,7 @@ Once you've generated a user name and password, copy those values into your **co
 	"keyFile": "",
 	"certFile": "",
 	"adminKeyFile": "",
-	"adminCertFile": ""
+	"adminCertFile": "",
 	"authenticationScheme": "basic",
 	"authSecret": "my_secret_change_me",
 	"authSalt": "my_salt_change_me",
