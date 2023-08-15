@@ -4,8 +4,10 @@ For MailSlurper to run correctly it must be configured. In the [Getting Started]
 {
 	"wwwAddress": "127.0.0.1",
 	"wwwPort": 8080,
+        "wwwPublicURL": "example.com",
 	"serviceAddress": "127.0.0.1",
 	"servicePort": 8085,
+        "servicePublicURL": "example.com/api",
 	"smtpAddress": "127.0.0.1",
 	"smtpPort": 2500,
 	"dbEngine": "SQLite",
